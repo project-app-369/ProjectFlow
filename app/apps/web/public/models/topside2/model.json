@@ -74,13 +74,13 @@
    "id": "mechanical",
    "name": "Mechanical",
    "color": "#e8943a",
-   "triangles": 4416085
+   "triangles": 4696441
   },
   {
    "id": "electrical",
    "name": "Electrical",
    "color": "#e5a93a",
-   "triangles": 885564
+   "triangles": 843920
   },
   {
    "id": "lighting",
@@ -110,7 +110,7 @@
    "id": "hvac",
    "name": "HVAC",
    "color": "#3b82f6",
-   "triangles": 715503
+   "triangles": 283996
   },
   {
    "id": "safety",
@@ -155,7 +155,7 @@
     "top": 21.32
    },
    "file": "cd.glb",
-   "bytes": 6664756,
+   "bytes": 6664724,
    "triangles": 1316349,
    "equipment": 28
   },
@@ -168,9 +168,9 @@
     "top": 29.32
    },
    "file": "id.glb",
-   "bytes": 6360068,
-   "triangles": 1423363,
-   "equipment": 22
+   "bytes": 6457412,
+   "triangles": 1442252,
+   "equipment": 24
   },
   {
    "id": "md",
@@ -181,9 +181,9 @@
     "top": 55.54
    },
    "file": "md.glb",
-   "bytes": 10737868,
-   "triangles": 2347202,
-   "equipment": 34
+   "bytes": 12209976,
+   "triangles": 2608644,
+   "equipment": 37
   }
  ],
  "systems": [
@@ -429,8 +429,8 @@
    "deck": "id",
    "disc": "electrical",
    "file": "sys-id-electrical.glb",
-   "bytes": 1695448,
-   "triangles": 479106
+   "bytes": 1558376,
+   "triangles": 437479
   },
   {
    "deck": "id",
@@ -548,8 +548,8 @@
    "deck": "md",
    "disc": "hvac",
    "file": "sys-md-hvac.glb",
-   "bytes": 3148848,
-   "triangles": 669060
+   "bytes": 1054088,
+   "triangles": 237557
   },
   {
    "deck": "md",
@@ -18823,7 +18823,7 @@
    "disc": "electrical",
    "group": "Main electrical equipment",
    "item": null,
-   "triangles": 253950,
+   "triangles": 212306,
    "decks": [
     "cd",
     "id",
@@ -19239,16 +19239,6 @@
    "n": 1709,
    "disc": "hvac",
    "group": "HVAC equipment",
-   "item": "STT-PACU-2",
-   "triangles": 176718,
-   "decks": [
-    "md"
-   ]
-  },
-  {
-   "n": 1710,
-   "disc": "hvac",
-   "group": "HVAC equipment",
    "item": "WORKER-MAINTENANCE_DUCT_HEATER",
    "triangles": 8535,
    "decks": [
@@ -19257,7 +19247,7 @@
    ]
   },
   {
-   "n": 1711,
+   "n": 1710,
    "disc": "hvac",
    "group": "HVAC equipment",
    "item": "ZSF-6810A",
@@ -19267,7 +19257,7 @@
    ]
   },
   {
-   "n": 1712,
+   "n": 1711,
    "disc": "hvac",
    "group": "HVAC equipment",
    "item": "ZSF-6810B",
@@ -19277,27 +19267,7 @@
    ]
   },
   {
-   "n": 1713,
-   "disc": "hvac",
-   "group": "HVAC equipment",
-   "item": "ZZZ-6810A",
-   "triangles": 126400,
-   "decks": [
-    "md"
-   ]
-  },
-  {
-   "n": 1714,
-   "disc": "hvac",
-   "group": "HVAC equipment",
-   "item": "ZZZ-6810B",
-   "triangles": 128389,
-   "decks": [
-    "md"
-   ]
-  },
-  {
-   "n": 1715,
+   "n": 1712,
    "disc": "safety",
    "group": "Safety equipment",
    "item": null,
@@ -19473,7 +19443,7 @@
    "triangles": 26266
   },
   {
-   "tag": "TS-dsf-safety-1715",
+   "tag": "TS-dsf-safety-1712",
    "deck": "dsf",
    "disc": "safety",
    "name": "Safety \u00b7 Safety equipment",
@@ -20257,7 +20227,7 @@
    "triangles": 323733
   },
   {
-   "tag": "TS-sd-safety-1715",
+   "tag": "TS-sd-safety-1712",
    "deck": "sd",
    "disc": "safety",
    "name": "Safety \u00b7 Safety equipment",
@@ -28944,7 +28914,7 @@
    "deck": "cd",
    "disc": "mechanical",
    "name": "DV-8007",
-   "triangles": 25711,
+   "triangles": 25727,
    "equipment": true
   },
   {
@@ -28952,7 +28922,7 @@
    "deck": "cd",
    "disc": "mechanical",
    "name": "DV-8008",
-   "triangles": 25711,
+   "triangles": 25695,
    "equipment": true
   },
   {
@@ -29244,7 +29214,7 @@
    "deck": "id",
    "disc": "electrical",
    "name": "Electrical \u00b7 Main electrical equipment",
-   "triangles": 233777
+   "triangles": 192133
   },
   {
    "tag": "TS-id-electrical-1676",
@@ -30269,21 +30239,21 @@
    "triangles": 164
   },
   {
-   "tag": "TS-id-hvac-1710",
+   "tag": "TS-id-hvac-1709",
    "deck": "id",
    "disc": "hvac",
    "name": "HVAC \u00b7 HVAC equipment \u00b7 WORKER-MAINTENANCE_DUCT_HEATER",
    "triangles": 4089
   },
   {
-   "tag": "TS-id-hvac-1711",
+   "tag": "TS-id-hvac-1710",
    "deck": "id",
    "disc": "hvac",
    "name": "HVAC \u00b7 HVAC equipment \u00b7 ZSF-6810A",
    "triangles": 848
   },
   {
-   "tag": "TS-id-hvac-1712",
+   "tag": "TS-id-hvac-1711",
    "deck": "id",
    "disc": "hvac",
    "name": "HVAC \u00b7 HVAC equipment \u00b7 ZSF-6810B",
@@ -31144,7 +31114,7 @@
    "triangles": 1122621
   },
   {
-   "tag": "TS-id-safety-1715",
+   "tag": "TS-id-safety-1712",
    "deck": "id",
    "disc": "safety",
    "name": "Safety \u00b7 Safety equipment",
@@ -37536,6 +37506,22 @@
    "equipment": true
   },
   {
+   "tag": "ZET-7210A",
+   "deck": "id",
+   "disc": "mechanical",
+   "name": "ZET-7210A",
+   "triangles": 8880,
+   "equipment": true
+  },
+  {
+   "tag": "ZET-7210B",
+   "deck": "id",
+   "disc": "mechanical",
+   "name": "ZET-7210B",
+   "triangles": 10017,
+   "equipment": true
+  },
+  {
    "tag": "ZZZ-4201",
    "deck": "id",
    "disc": "mechanical",
@@ -38442,29 +38428,8 @@
    "tag": "TS-md-hvac-1709",
    "deck": "md",
    "disc": "hvac",
-   "name": "HVAC \u00b7 HVAC equipment \u00b7 STT-PACU-2",
-   "triangles": 176718
-  },
-  {
-   "tag": "TS-md-hvac-1710",
-   "deck": "md",
-   "disc": "hvac",
    "name": "HVAC \u00b7 HVAC equipment \u00b7 WORKER-MAINTENANCE_DUCT_HEATER",
    "triangles": 4446
-  },
-  {
-   "tag": "TS-md-hvac-1713",
-   "deck": "md",
-   "disc": "hvac",
-   "name": "HVAC \u00b7 HVAC equipment \u00b7 ZZZ-6810A",
-   "triangles": 126400
-  },
-  {
-   "tag": "TS-md-hvac-1714",
-   "deck": "md",
-   "disc": "hvac",
-   "name": "HVAC \u00b7 HVAC equipment \u00b7 ZZZ-6810B",
-   "triangles": 128389
   },
   {
    "tag": "TS-md-instrument-1684",
@@ -39041,7 +39006,7 @@
    "triangles": 455312
   },
   {
-   "tag": "TS-md-safety-1715",
+   "tag": "TS-md-safety-1712",
    "deck": "md",
    "disc": "safety",
    "name": "Safety \u00b7 Safety equipment",
@@ -42969,7 +42934,7 @@
    "deck": "md",
    "disc": "mechanical",
    "name": "CAE-2614A",
-   "triangles": 163014,
+   "triangles": 164014,
    "equipment": true
   },
   {
@@ -42977,7 +42942,7 @@
    "deck": "md",
    "disc": "mechanical",
    "name": "CAE-2614B",
-   "triangles": 163062,
+   "triangles": 162086,
    "equipment": true
   },
   {
@@ -43101,6 +43066,14 @@
    "equipment": true
   },
   {
+   "tag": "PACU-2",
+   "deck": "md",
+   "disc": "mechanical",
+   "name": "PACU-2",
+   "triangles": 95725,
+   "equipment": true
+  },
+  {
    "tag": "PBA-4730",
    "deck": "md",
    "disc": "mechanical",
@@ -43162,6 +43135,22 @@
    "disc": "mechanical",
    "name": "ZZZ-4710",
    "triangles": 205550,
+   "equipment": true
+  },
+  {
+   "tag": "ZZZ-6810A",
+   "deck": "md",
+   "disc": "mechanical",
+   "name": "ZZZ-6810A",
+   "triangles": 81825,
+   "equipment": true
+  },
+  {
+   "tag": "ZZZ-6810B",
+   "deck": "md",
+   "disc": "mechanical",
+   "name": "ZZZ-6810B",
+   "triangles": 83885,
    "equipment": true
   },
   {

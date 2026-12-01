@@ -186,6 +186,11 @@ def classify(p, tags, full):
         return "mechanical", "Vendor equipment" if "VENDOR" in full else seg if seg != "Equipment" else "Other equipment", clean(sub) if sub else None, None
     if letter == "X":
         return "pipe_supports", "Pipe supports", None, None
+    if letter in "EH" and ("MAIN_EQUI" in branch or "EQUIPMENT" in branch.upper().replace("EQUIP_SUPPORT", "")):
+        # listed equipment modelled by the electrical (transformers ZET-7210A/B) and HVAC (PACU-2, ZZZ-6810A/B) disciplines: one tag node like the mechanical ones
+        tag = next((t for t in tags if t in branch or t in sub), None)
+        if tag:
+            return "mechanical", "Equipment", tag, tag
     if letter == "E":
         if "LIGHTING" in branch.upper():
             return "lighting", segment_label(branch), None, None

@@ -45,7 +45,7 @@ def load_units():
     for u in units:
         if u["item"] and (re.match(r"(SUB)?EQUIPMENT \d+ of", u["item"]) or u["item"].lower().endswith("_footprint")):
             u["item"] = None  # a name made of the model tree's own words says nothing
-        folder = "gb4" if u["p2"] else "ga5"
+        folder = "gb5" if u["p2"] else "ga6"
         path = TDS / folder / f"{u['id']}.bin"
         u["mesh"] = read_bin(path) if path.exists() else None
         u["tris"] = 0 if u["mesh"] is None else len(u["mesh"][1])
